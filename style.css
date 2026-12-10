@@ -1,0 +1,13 @@
+/* Muda a cor de fundo da página para cinzento */
+body {
+    background-color: grey;
+}
+
+/* Cria a "consola": fundo branco, letras pretas e uma altura mínima */
+#consola {
+    background-color: white;
+    color: black;
+    min-height: 150px;
+    padding: 10px;
+    font-family: monospace;
+}

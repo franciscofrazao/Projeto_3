@@ -8,22 +8,8 @@
     <meta charset="UTF-8">
     <!-- Define o título que aparece no separador do navegador -->
     <title>Ciclos de repetição (for)</title>
-    <!-- Inicia o CSS -->
-    <style>
-        /* Muda a cor de fundo da página para cinzento */
-        body {
-            background-color: grey;
-        }
-        /* Cria a "consola": fundo branco, letras pretas e uma altura mínima */
-        #consola {
-            background-color: white;
-            color: black;
-            min-height: 150px;
-            padding: 10px;
-            font-family: monospace;
-        }
-    /* Fecha o CSS */
-    </style>
+    <!-- Liga esta página ao ficheiro CSS (aspeto da página) -->
+    <link rel="stylesheet" href="style.css">
 <!-- Fecha a secção de configuração -->
 </head>
 <!-- Inicia o corpo da página (tudo o que aparece visível no ecrã) -->
@@ -43,40 +29,8 @@
     <!-- Cria a caixa onde o JavaScript vai escrever os resultados -->
     <div id="consola"></div>
 
-    <!-- Inicia o bloco onde escrevemos código JavaScript -->
-    <script>
-        // ANATOMIA DO CICLO FOR: for (let i = 1; i <= 10; i++)
-        // Inicialização: cria a variável contadora e dá-lhe o valor inicial (let i = 1)
-        // Condição: o ciclo repete enquanto esta condição for verdadeira (i <= 10)
-        // Incremento: muda o contador no fim de cada volta (i++ soma 1)
-
-        // ---------- TABUADA ----------
-        // Cria a função tabuada, que é executada quando se clica no botão "Mostrar tabuada"
-        function tabuada() {
-            // Vai buscar o texto escrito na caixa
-            let valor = document.getElementById("numero").value;
-            // Verifica se a caixa está vazia
-            if (valor === "") {
-                // Mostra uma mensagem na consola a pedir um número
-                document.getElementById("consola").innerHTML = "Escreve um número primeiro.";
-                // Termina a função (não faz a tabuada)
-                return;
-            // Fecha a verificação
-            }
-            // Converte o texto num número
-            let numero = Number(valor);
-            // Limpa a consola e escreve o título da tabuada
-            document.getElementById("consola").innerHTML = "Tabuada do " + numero + "<br>";
-            // Começa em 1, repete até 10 e soma 1 a cada volta
-            for (let i = 1; i <= 10; i++) {
-                // Acrescenta à consola a conta completa, por exemplo: 3 x 4 = 12
-                document.getElementById("consola").innerHTML += numero + " x " + i + " = " + (numero * i) + "<br>";
-            // Fecha o ciclo for
-            }
-        // Fecha a função tabuada
-        }
-    </script>
-<!-- Fecha o bloco de código JavaScript -->
+    <!-- Liga esta página ao ficheiro JavaScript (comportamento da página) -->
+    <script src="javascript.js"></script>
 <!-- Fecha o corpo visível da página -->
 </body>
 <!-- Fecha o documento HTML -->
